@@ -1,6 +1,6 @@
 > Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live - John Woods
 
-Welcome to the Development Page! This page is broken into four sections, each targeted for a different level of competency. All of them are about Front end development; I will create the Back end page later. Don't worry if you are not experienced enough to understand a section. If you really want to add a feature, I believe in you to learn how. 
+Welcome to the Development Page! This page is broken into four sections, each targeted for a different level of competency. Don't worry if you are not experienced enough to understand a section. If you really want to add a feature, I believe in you to learn how. 
 * Beginners - This is if you have no programming background whatsoever.
 * Intermediate - This is if you have a little experience with HTML/CSS. 
 * Advanced - This is what I'd consider myself to be, given that Delta Sigma Pi is a business fraternity. 
@@ -77,7 +77,7 @@ Typically, an import for a stylesheet will look like this, which will be inside 
 
 Version Control Flow:
 
-  At this point, you should have a decent understanding of how Github works. If you don't, please go through the Atlassian tutorial for Github that can be found on the sidebar. For us, there are two primary aspects. First, you may edit the site through your own account or through the dsp-nurho Github account. If you are accessing through your own, then be sure to log into the dsp-nurho Github account to give yourself push permissions unless you want to send frequent pull requests. If you don't know what pull requests are, then I suggest you take this time to familiarize yourself with StackOverflow. It's a great resource. Second, there is the method of working with Github. Github has a concept called _branches_. Each branch represents a different state of the project. Typically, with two Webmasters, there will 3 branches. `master`, `[name_of_webmaster_1]`, and `[name_of_webmaster_2]`. Here is the workflow. First, copy the contents of master onto each webmaster's branch. You can do this with
+  At this point, you should have a decent understanding of how Github works. If you don't, please go through the Atlassian tutorial for Github that can be found on the sidebar. For us, there are two primary aspects. First, you may edit the site through your own account or through the bcnc Github account. If you are accessing through your own, then be sure to log into the bcnc Github account to give yourself push permissions unless you want to send frequent pull requests. If you don't know what pull requests are, then I suggest you take this time to familiarize yourself with StackOverflow. It's a great resource. Second, there is the method of working with Github. Github has a concept called _branches_. Each branch represents a different state of the project. Typically, with two Webmasters, there will 3 branches. `master`, `[name_of_webmaster_1]`, and `[name_of_webmaster_2]`. Here is the workflow. First, copy the contents of master onto each webmaster's branch. You can do this with
 ```
 git branch new-feature-webmaster-1 (this makes the branch)
 git checkout new-feature-webmaster-1 (this switches you over to the branch)
